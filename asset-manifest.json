@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/react-introduccion/static/css/main.8b6c0c45.css",
+    "main.js": "/react-introduccion/static/js/main.4b86e53d.js",
+    "index.html": "/react-introduccion/index.html",
+    "static/media/delete.svg": "/react-introduccion/static/media/delete.7018c4465589031bd51c8efbe21df9ca.svg",
+    "static/media/check.svg": "/react-introduccion/static/media/check.e9a948bba52a34123d2ed7aeda0ea495.svg",
+    "main.8b6c0c45.css.map": "/react-introduccion/static/css/main.8b6c0c45.css.map",
+    "main.4b86e53d.js.map": "/react-introduccion/static/js/main.4b86e53d.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.8b6c0c45.css",
+    "static/js/main.4b86e53d.js"
+  ]
+}
